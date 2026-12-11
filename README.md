@@ -26,6 +26,7 @@ it self-checking, and how statements become a book — assuming no accounting ba
 | `ledgerforge.book` | generic piecash helpers (read balances, set FX prices) |
 | `ledgerforge.serve` | LAN-gated static-HTML + POST-to-JSON server for the review pages |
 | `ledgerforge.config` | `Settings` — the per-entity configuration schema |
+| `wolfram/LedgerForgeAccounts.wl` | micro-entity LLP accounts (figures, display that casts, PDF via WeasyPrint) and the year-end close, from a GnuCash book; Wolfram Language, see [wolfram/README.md](wolfram/README.md) |
 
 ## Install (editable, in a workspace)
 

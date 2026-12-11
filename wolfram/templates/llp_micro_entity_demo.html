@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<title>`entity` `number`: accounts for the year ended `period_end`</title>
+<meta name="description" content="Build `build_hash`">
+<!-- A minimal example of a micro-entity LLP accounts template for LedgerForgeAccounts.
+     Every figure is a slot in backticks, filled from the display figures (LFCastDisplay, LFFormat).
+     A real filing needs the entity's own wording: members' report, statements, notes. -->
+<style>
+@page { size: A4; margin: 22mm 20mm; @top-center { content: "`entity` `number`"; font: bold 9pt Helvetica, Arial, sans-serif; } }
+body { font: 10.5pt/1.4 Helvetica, Arial, sans-serif; }
+section { page-break-after: always; position: relative; }
+section:last-child { page-break-after: auto; }
+body.draft section.cover::before { content: "DRAFT"; position: absolute; left: 0; right: 0; top: 80mm; text-align: center;
+  font-size: 120pt; font-weight: bold; opacity: 0.09; transform: rotate(-40deg); }
+table { border-collapse: collapse; width: 100%; }
+td, th { padding: 2pt 4pt; } td.n, th.n { text-align: right; width: 28mm; }
+tr.total td { font-weight: bold; border-top: 0.6pt solid #000; }
+</style></head>
+<body class="`body_class`">
+<section class="cover">
+  <h1>`entity`</h1>
+  <p>Limited Liability Partnership No. `number`</p>
+  <h2>Balance sheet at `period_end`</h2>
+  <table>
+    <tr><th></th><th class="n">`year`<br>£</th><th class="n">`prior_year`<br>£</th></tr>
+    <tr><td>Fixed assets</td><td class="n">`bs_fixed`</td><td class="n">`bsp_fixed`</td></tr>
+    <tr><td>Current assets</td><td class="n">`bs_currentAssets`</td><td class="n">`bsp_currentAssets`</td></tr>
+    <tr><td>Creditors: amounts falling due within one year</td><td class="n">`bs_currentLiabilities`</td><td class="n">`bsp_currentLiabilities`</td></tr>
+    <tr class="total"><td>Net assets attributable to members</td><td class="n">`bs_netAssets`</td><td class="n">`bsp_netAssets`</td></tr>
+    <tr><td>Loans and other debts due to members</td><td class="n">`bs_loans`</td><td class="n">`bsp_loans`</td></tr>
+    <tr><td>Members' other interests</td><td class="n">`bs_membersOtherInterests`</td><td class="n">`bsp_membersOtherInterests`</td></tr>
+    <tr class="total"><td>Total members' interests</td><td class="n">`bs_membersInterests`</td><td class="n">`bsp_membersInterests`</td></tr>
+  </table>
+</section>
+<section>
+  <h2>Income statement for the year ended `period_end`</h2>
+  <table>
+    <tr><th></th><th class="n">`year`<br>£</th><th class="n">`prior_year`<br>£</th></tr>
+    <tr><td>Turnover</td><td class="n">`pl_turnover`</td><td class="n">`plp_turnover`</td></tr>
+    <tr><td>Cost of sales</td><td class="n">`pl_costOfSales`</td><td class="n">`plp_costOfSales`</td></tr>
+    <tr class="total"><td>Gross profit</td><td class="n">`pl_grossProfit`</td><td class="n">`plp_grossProfit`</td></tr>
+    <tr><td>Administrative expenses</td><td class="n">`pl_admin`</td><td class="n">`plp_admin`</td></tr>
+    <tr><td>Depreciation</td><td class="n">`pl_depreciation`</td><td class="n">`plp_depreciation`</td></tr>
+    <tr class="total"><td>Profit for the financial year available for discretionary division among members</td><td class="n">`pl_profit`</td><td class="n">`plp_profit`</td></tr>
+  </table>
+</section>
+</body></html>
